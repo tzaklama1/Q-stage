@@ -49,7 +49,7 @@ N_SITES   = 12        # total number of sites
 # --- Hamiltonian parameters ------------------------------------------------
 V_LIST = [0.0, 1.0, 4.0]
 T_LIST = [1.0 for _ in V_LIST]
-N_LIST = [int(N_LIST/2) for _ in V_LIST]      
+N_LIST = [int(N_SITES/2) for _ in V_LIST]      
 
 # --- optimisation ----------------------------------------------------------
 LOSS_TYPE = "overlap_multi"     # "overlap_multi"  or  "overlap_loss" for single wavefunction optimization
